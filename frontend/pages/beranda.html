@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Status Ruangan — Efisiensi Energi Berbasis IoT BAU UMSurabaya</title>
+  <script src="../js/tema.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/halaman.css">
+</head>
+<body>
+  <a href="#isi-utama" class="lewati-ke-isi">Lewati ke isi utama</a>
+
+  <header class="bilah-atas">
+    <div class="bilah-atas-kiri">
+      <a href="beranda.html" class="identitas-sistem" aria-label="Efisiensi Energi Berbasis IoT — Biro Administrasi Umum (BAU) UMSurabaya, kembali ke Beranda">
+        <span class="ikon-merek" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <span class="teks-merek">
+          <span class="nama-sistem">Efisiensi Energi Berbasis IoT</span>
+          <span class="unit-sistem">Biro Administrasi Umum (BAU) UMSurabaya</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="bilah-atas-kanan">
+      <button type="button" class="tombol-tema" data-action="ganti-tema" aria-label="Mode gelap" aria-pressed="false">
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></span>
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></span>
+      </button>
+      <a href="profil.html" class="info-pengguna" title="Buka profil saya">
+        <span class="avatar" data-bind="inisial_pengguna" aria-hidden="true"></span>
+        <span class="teks-pengguna">
+          <span class="nama-pengguna" data-bind="nama_pengguna"></span>
+          <span class="label-peran" data-bind="peran_pengguna"></span>
+        </span>
+      </a>
+      <button type="button" class="btn btn-sekunder" data-action="keluar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        <span>Keluar</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="banner-gangguan" role="alert" data-bind="gangguan_aktif" hidden>
+    <div class="banner-gangguan-isi">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span data-bind="pesan_gangguan"></span>
+    </div>
+    <a href="notifikasi.html" class="tautan-banner">Lihat daftar gangguan</a>
+  </div>
+
+  <div class="kerangka-utama">
+    <nav id="nav-utama" class="nav-samping" aria-label="Navigasi utama">
+      <div class="kelompok-nav">
+        <p class="judul-kelompok-nav">Pemantauan</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="beranda.html" class="tautan-nav is-aktif" aria-current="page">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </span>
+                <span>Beranda</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="kamera.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+                </span>
+                <span>Kamera</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="laporan.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </span>
+                <span>Laporan Energi</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="notifikasi.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </span>
+                <span>Notifikasi</span>
+              </span>
+              <span class="lencana-angka-nav" data-bind="lencana_gangguan" hidden></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="kelompok-nav">
+        <p class="judul-kelompok-nav">Sistem &amp; Audit</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="pengaturan.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                </span>
+                <span>Pengaturan</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="log.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                </span>
+                <span>Log Aktivitas</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="profil.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </span>
+                <span>Profil Saya</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Khusus Operator: hanya Akun Pengguna (S08). guard.js menonaktifkan
+           tautan ini bagi Pengelola BAU, bukan menyembunyikannya. -->
+      <div class="kelompok-nav" data-role="operator">
+        <p class="judul-kelompok-nav">Khusus Operator</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="akun.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </span>
+                <span>Akun Pengguna</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="isi-utama" class="konten-utama" tabindex="-1">
+      <div class="kepala-halaman-padat">
+        <div>
+          <h1 class="judul-halaman">Status Ruangan Kuliah</h1>
+          <p class="deskripsi-halaman">Gedung A, lantai 2</p>
+        </div>
+        <div class="indikator-koneksi" role="status" aria-live="polite">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg>
+          <span data-bind="status_koneksi">Memuat status koneksi…</span>
+        </div>
+      </div>
+
+      <!-- Ringkasan diisi skrip halaman; tanda "–" berarti data belum masuk. -->
+      <section class="baris-ringkasan" aria-label="Ringkasan gedung saat ini">
+        <div class="kotak-ringkasan dengan-ikon">
+          <span class="ikon-ringkasan" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path></svg></span>
+          <span class="label-ringkasan">Ruangan Menyala</span>
+          <span class="nilai-ringkasan"><span data-bind="ruangan_menyala">–</span>/<span data-bind="total_ruangan">–</span></span>
+        </div>
+
+        <div class="kotak-ringkasan dengan-ikon">
+          <span class="ikon-ringkasan" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></span>
+          <span class="label-ringkasan">Total Daya</span>
+          <span class="nilai-ringkasan" data-bind="total_daya_kw">–</span>
+        </div>
+
+        <div class="kotak-ringkasan dengan-ikon">
+          <span class="ikon-ringkasan" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg></span>
+          <span class="label-ringkasan">Hari Ini</span>
+          <span class="nilai-ringkasan" data-bind="kwh_hari_ini">–</span>
+        </div>
+
+        <div class="kotak-ringkasan dengan-ikon" id="kotak-gangguan-aktif">
+          <span class="ikon-ringkasan" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+          <span class="label-ringkasan">Gangguan Aktif</span>
+          <span class="nilai-ringkasan"><span data-bind="jumlah_gangguan_aktif">–</span> gangguan</span>
+        </div>
+      </section>
+
+      <!-- Template kartu ruangan. Ikon status sengaja netral; warna mengikuti kelas is-* kartu. -->
+      <template id="tpl-kartu-ruangan">
+        <article class="kartu-ruangan">
+          <div class="kartu-kepala">
+            <div class="kartu-judul-grup">
+              <a class="kode-ruangan" href="ruangan.html" data-tautan-ruangan title="Buka detail ruangan"><span data-bind="kode_ruangan"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg></a>
+              <a class="info-kamera" href="kamera.html" data-tautan-kamera title="Lihat kamera ruangan ini">Kamera: <span data-bind="status_kamera">&nbsp;</span></a>
+            </div>
+            <span class="badge-status">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="2.5" fill="currentColor"></circle>
+              </svg>
+              <span data-bind="status_ruangan">&nbsp;</span>
+            </span>
+          </div>
+
+          <div class="kartu-metrik">
+            <div class="blok-metrik">
+              <div class="baris-angka-utama">
+                <span class="angka-besar" data-bind="jumlah_orang">–</span>
+                <span class="satuan-metrik">orang</span>
+              </div>
+            </div>
+            <div class="blok-metrik blok-metrik-kanan">
+              <div class="baris-angka-utama">
+                <span class="angka-besar" data-bind="daya_w">–</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="daftar-perangkat-kartu">
+            <div class="kotak-perangkat" data-perangkat="lampu">
+              <span class="nama-perangkat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path></svg>Lampu</span>
+              <span class="status-perangkat">
+                <span data-bind="status_lampu">&nbsp;</span>
+              </span>
+            </div>
+            <div class="kotak-perangkat" data-perangkat="ac_1">
+              <span class="nama-perangkat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"></line><line x1="3.5" y1="7" x2="20.5" y2="17"></line><line x1="20.5" y1="7" x2="3.5" y2="17"></line></svg>AC 1</span>
+              <span class="status-perangkat">
+                <span data-bind="status_ac_1">&nbsp;</span>
+              </span>
+            </div>
+            <div class="kotak-perangkat" data-perangkat="ac_2">
+              <span class="nama-perangkat"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"></line><line x1="3.5" y1="7" x2="20.5" y2="17"></line><line x1="20.5" y1="7" x2="3.5" y2="17"></line></svg>AC 2</span>
+              <span class="status-perangkat">
+                <span data-bind="status_ac_2">&nbsp;</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="kartu-status-baris">
+            <span class="teks-mode-kendali" data-bind="status_kendali">&nbsp;</span>
+            <span class="teks-mode-kendali is-hitung-mundur" data-bind="penghitung_kosong"></span>
+            <span class="teks-mode-kendali angka-tabular" data-bind="hitung_mundur_tahan"></span>
+            <span class="waktu-pembaruan"><span data-bind="diperbarui">&nbsp;</span> WIB</span>
+          </div>
+
+          <div class="kartu-aksi">
+            <button type="button" class="btn btn-utama" data-action="nyalakan">Nyalakan</button>
+            <button type="button" class="btn btn-sekunder" data-action="matikan">Matikan</button>
+            <button type="button" class="btn btn-sekunder" data-action="kembali-otomatis" hidden>Otomatis</button>
+          </div>
+        </article>
+      </template>
+
+      <!-- Kartu ruangan dibentuk beranda.js dari data API-03 / SSE API-14 -->
+      <section aria-label="Daftar ruangan kuliah">
+        <div data-list="ruangan" class="grid-ruangan">
+          <!-- Kerangka muat; terhapus sendiri begitu kartu pertama digambar. -->
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+          <div class="kerangka-kartu" aria-hidden="true"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="kaki-halaman">
+    <p class="pesan-privasi">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>Sistem hanya menghitung jumlah orang. Tidak ada rekaman atau pengenalan wajah.</span>
+    </p>
+    <span>BAU Universitas Muhammadiyah Surabaya · <span class="angka-tabular" data-bind="tanggal_hari_ini"></span></span>
+  </footer>
+
+  <!-- Wadah pesan sementara untuk toast.js -->
+  <div id="wadah-toast" class="wadah-toast" role="status" aria-live="polite"></div>
+
+  <!-- Dialog konfirmasi kendali manual (K3-UI-05): ruangan, perangkat, aksi, durasi -->
+  <dialog id="dialog-konfirmasi" class="dialog-konfirmasi" aria-labelledby="judul-dialog-konfirmasi">
+    <div class="panel-dialog" data-wadah-konfirmasi>
+      <div class="dialog-kepala">
+        <h2 id="judul-dialog-konfirmasi" class="dialog-judul">Kendali Manual Ruang <span data-bind="kode_ruangan_dialog">&nbsp;</span></h2>
+        <button type="button" class="btn btn-sekunder" data-action="tutup-dialog" aria-label="Tutup dialog">Tutup</button>
+      </div>
+      <div class="dialog-isi">
+        <fieldset class="kelompok-pilihan">
+          <legend class="judul-pilihan">1. Pilih perangkat yang diatur</legend>
+          <div class="grid-pilihan-tiga">
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-perangkat-semua" name="dialog_perangkat" value="semua" checked>
+              <label for="dialog-perangkat-semua" class="label-opsi-kartu">Semua (Lampu &amp; AC)</label>
+            </div>
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-perangkat-ac" name="dialog_perangkat" value="ac">
+              <label for="dialog-perangkat-ac" class="label-opsi-kartu">AC Saja</label>
+            </div>
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-perangkat-lampu" name="dialog_perangkat" value="lampu">
+              <label for="dialog-perangkat-lampu" class="label-opsi-kartu">Lampu Saja</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="kelompok-pilihan">
+          <legend class="judul-pilihan">2. Pilih tindakan</legend>
+          <div class="grid-pilihan-dua">
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-aksi-matikan" name="dialog_aksi" value="matikan" checked>
+              <label for="dialog-aksi-matikan" class="label-opsi-kartu">Matikan</label>
+            </div>
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-aksi-nyalakan" name="dialog_aksi" value="nyalakan">
+              <label for="dialog-aksi-nyalakan" class="label-opsi-kartu">Nyalakan</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="kelompok-pilihan">
+          <legend class="judul-pilihan">3. Durasi tahan manual</legend>
+          <div class="grid-pilihan-tiga">
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-durasi-30" name="dialog_durasi" value="30">
+              <label for="dialog-durasi-30" class="label-opsi-kartu">30 menit</label>
+            </div>
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-durasi-60" name="dialog_durasi" value="60" checked>
+              <label for="dialog-durasi-60" class="label-opsi-kartu">60 menit</label>
+            </div>
+            <div class="opsi-kartu">
+              <input type="radio" id="dialog-durasi-120" name="dialog_durasi" value="120">
+              <label for="dialog-durasi-120" class="label-opsi-kartu">120 menit</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <p class="catatan-tenang">Setelah durasi berakhir, ruangan otomatis kembali mengikuti sensor jumlah orang. Anda juga dapat menekan tombol Otomatis kapan saja.</p>
+      </div>
+      <div class="dialog-kaki">
+        <button type="button" class="btn btn-sekunder" data-action="tutup-dialog">Batal</button>
+        <button type="button" class="btn btn-bahaya" data-action="konfirmasi-perintah" data-konfirmasi-utama>Konfirmasi perintah</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="../js/pages/beranda.js"></script>
+</body>
+</html>

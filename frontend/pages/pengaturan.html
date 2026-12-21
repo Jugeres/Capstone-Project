@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pengaturan — Efisiensi Energi Berbasis IoT BAU UMSurabaya</title>
+  <script src="../js/tema.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/halaman.css">
+</head>
+<body>
+  <a href="#isi-utama" class="lewati-ke-isi">Lewati ke isi utama</a>
+
+  <header class="bilah-atas">
+    <div class="bilah-atas-kiri">
+      <a href="beranda.html" class="identitas-sistem" aria-label="Efisiensi Energi Berbasis IoT — Biro Administrasi Umum (BAU) UMSurabaya, kembali ke Beranda">
+        <span class="ikon-merek" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <span class="teks-merek">
+          <span class="nama-sistem">Efisiensi Energi Berbasis IoT</span>
+          <span class="unit-sistem">Biro Administrasi Umum (BAU) UMSurabaya</span>
+        </span>
+      </a>
+    </div>
+
+    <div class="bilah-atas-kanan">
+      <button type="button" class="tombol-tema" data-action="ganti-tema" aria-label="Mode gelap" aria-pressed="false">
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></span>
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></span>
+      </button>
+      <a href="profil.html" class="info-pengguna" title="Buka profil saya">
+        <span class="avatar" data-bind="inisial_pengguna" aria-hidden="true"></span>
+        <span class="teks-pengguna">
+          <span class="nama-pengguna" data-bind="nama_pengguna"></span>
+          <span class="label-peran" data-bind="peran_pengguna"></span>
+        </span>
+      </a>
+      <button type="button" class="btn btn-sekunder" data-action="keluar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        <span>Keluar</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="banner-gangguan" role="alert" data-bind="gangguan_aktif" hidden>
+    <div class="banner-gangguan-isi">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span data-bind="pesan_gangguan"></span>
+    </div>
+    <a href="notifikasi.html" class="tautan-banner">Lihat daftar gangguan</a>
+  </div>
+
+  <div class="kerangka-utama">
+    <nav id="nav-utama" class="nav-samping" aria-label="Navigasi utama">
+      <div class="kelompok-nav">
+        <p class="judul-kelompok-nav">Pemantauan</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="beranda.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                </span>
+                <span>Beranda</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="kamera.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 7l-7 5 7 5V7z"></path><rect x="1" y="5" width="15" height="14" rx="2"></rect></svg>
+                </span>
+                <span>Kamera</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="laporan.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                </span>
+                <span>Laporan Energi</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="notifikasi.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                </span>
+                <span>Notifikasi</span>
+              </span>
+              <span class="lencana-angka-nav" data-bind="lencana_gangguan" hidden></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="kelompok-nav">
+        <p class="judul-kelompok-nav">Sistem &amp; Audit</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="pengaturan.html" class="tautan-nav is-aktif" aria-current="page">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                </span>
+                <span>Pengaturan</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="log.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                </span>
+                <span>Log Aktivitas</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a href="profil.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </span>
+                <span>Profil Saya</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Khusus Operator: hanya Akun Pengguna (S08). guard.js menonaktifkan
+           tautan ini bagi Pengelola BAU, bukan menyembunyikannya. -->
+      <div class="kelompok-nav" data-role="operator">
+        <p class="judul-kelompok-nav">Khusus Operator</p>
+        <ul class="daftar-nav">
+          <li>
+            <a href="akun.html" class="tautan-nav">
+              <span class="tautan-nav-kiri">
+                <span class="ikon-nav" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                </span>
+                <span>Akun Pengguna</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <main id="isi-utama" class="konten-utama" tabindex="-1">
+      <div class="kepala-halaman">
+        <div>
+          <h1 class="judul-halaman">Pengaturan</h1>
+          <p class="deskripsi-halaman">Kelola ruangan, perangkat, dan parameter otomatisasi. Pengelola BAU dapat membaca semua nilai; hanya Operator yang dapat mengubahnya.</p>
+        </div>
+      </div>
+
+      <section class="panel-kartu" aria-labelledby="judul-daftar-ruangan">
+        <div class="kepala-seksi">
+          <h2 id="judul-daftar-ruangan" class="judul-seksi">Daftar Ruangan &amp; Perangkat</h2>
+          <p class="deskripsi-halaman">Semua ruangan terdaftar beserta jumlah AC, daya nominal, baseline mingguan, dan keadaan perangkatnya.</p>
+        </div>
+        <div class="pembungkus-tabel" tabindex="0" role="region" aria-label="Tabel daftar ruangan">
+          <table class="tabel-data tabel-tumpuk">
+            <caption class="khusus-pembaca-layar">Semua ruangan terdaftar</caption>
+            <thead>
+              <tr>
+                <th scope="col">Kode</th>
+                <th scope="col" class="kolom-angka">Jumlah AC</th>
+                <th scope="col" class="kolom-angka">Daya nominal</th>
+                <th scope="col" class="kolom-angka">Baseline</th>
+                <th scope="col">Perangkat</th>
+                <th scope="col">Keadaan</th>
+              </tr>
+            </thead>
+            <tbody data-list="daftar_ruangan_pengaturan"></tbody>
+          </table>
+        </div>
+        <template id="tpl-baris-ruangan-pengaturan">
+          <tr>
+            <td data-label="Kode" data-bind="baris_kode"></td>
+            <td data-label="Jumlah AC" class="kolom-angka" data-bind="baris_jumlah_ac"></td>
+            <td data-label="Daya nominal" class="kolom-angka" data-bind="baris_daya_nominal"></td>
+            <td data-label="Baseline" class="kolom-angka" data-bind="baris_baseline"></td>
+            <td data-label="Perangkat" data-bind="baris_perangkat"></td>
+            <td data-label="Keadaan"><span class="lencana" data-bind="baris_keadaan"></span></td>
+          </tr>
+        </template>
+      </section>
+
+      <section class="panel-kartu" aria-labelledby="judul-ubah-ruangan">
+        <div class="kepala-seksi">
+          <h2 id="judul-ubah-ruangan" class="judul-seksi">Ubah Ruangan</h2>
+          <p class="deskripsi-halaman">Pilih ruangan untuk melihat perangkatnya lalu mengubah data ruangan dan parameter otomatisasinya.</p>
+        </div>
+
+        <div class="baris-filter">
+          <div class="kelompok-form">
+            <label for="pilih-ruangan" class="label-form">Ruangan yang diubah</label>
+            <select id="pilih-ruangan" class="select-form" data-action="pilih-ruangan-pengaturan">
+              <option value="">Memuat daftar ruangan…</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-ubah-ruangan">
+        <div class="pembungkus-tabel" tabindex="0" role="region" aria-label="Tabel perangkat ruangan terpilih">
+          <table class="tabel-data">
+            <caption>Perangkat di ruangan ini</caption>
+            <thead>
+              <tr><th scope="col">Jenis</th><th scope="col">Koneksi</th></tr>
+            </thead>
+            <tbody data-list="daftar_perangkat"></tbody>
+          </table>
+        </div>
+        <template id="tpl-baris-perangkat">
+          <tr><td data-bind="baris_jenis"></td><td><span class="lencana" data-bind="baris_status"></span></td></tr>
+        </template>
+
+        <!-- data-role="operator": guard.js menonaktifkan isian ini bagi Pengelola BAU (tetap terlihat). -->
+        <form id="formulir-ruangan" class="kotak-formulir" data-role="operator" novalidate aria-label="Data ruangan">
+          <div class="grid-dua-kolom">
+            <div class="kelompok-form">
+              <label for="ruangan-jumlah-ac" class="label-form">Jumlah AC (0&#8288;–&#8288;4)</label>
+              <input type="number" id="ruangan-jumlah-ac" name="ruangan-jumlah-ac" class="input-form angka-tabular"
+                     min="0" max="4" step="1" inputmode="numeric">
+            </div>
+            <div class="kelompok-form">
+              <label for="ruangan-daya-nominal" class="label-form">Daya nominal (kW)</label>
+              <input type="number" id="ruangan-daya-nominal" name="ruangan-daya-nominal" class="input-form angka-tabular"
+                     min="0.01" step="0.01" inputmode="decimal">
+            </div>
+            <div class="kelompok-form">
+              <label for="ruangan-baseline" class="label-form">Baseline (kWh per minggu)</label>
+              <input type="number" id="ruangan-baseline" name="ruangan-baseline" class="input-form angka-tabular"
+                     min="0" step="0.01" inputmode="decimal">
+            </div>
+            <div class="kelompok-form">
+              <span class="label-form" id="label-ruangan-aktif">Keadaan ruangan</span>
+              <label class="pilihan-centang" for="ruangan-aktif">
+                <input type="checkbox" id="ruangan-aktif" name="ruangan-aktif">
+                <span>Ruangan aktif (masih dihitung otomatisasi)</span>
+              </label>
+            </div>
+          </div>
+          <p id="galat-ruangan" class="kotak-pesan-error" role="alert" hidden><span data-bind="galat_ruangan"></span></p>
+          <div class="baris-tombol">
+            <button type="button" class="btn btn-utama" data-action="simpan-ruangan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Simpan data ruangan</span>
+            </button>
+            <button type="button" class="btn btn-bahaya" data-action="hapus-ruangan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+              <span>Hapus ruangan</span>
+            </button>
+          </div>
+        </form>
+        </div>
+      </section>
+
+      <section class="panel-kartu" aria-labelledby="judul-parameter-pengaturan">
+        <div class="kepala-seksi">
+          <h2 id="judul-parameter-pengaturan" class="judul-seksi" data-bind="judul_parameter">Parameter Otomatisasi</h2>
+          <p class="deskripsi-halaman">Batas yang dipakai mesin aturan otomatis untuk ruangan yang dipilih di atas.</p>
+        </div>
+        <form id="formulir-parameter" class="kotak-formulir" data-role="operator" novalidate aria-label="Parameter otomatisasi">
+          <div class="grid-dua-kolom">
+            <div class="kelompok-form">
+              <label for="parameter-min-orang" class="label-form">Minimal jumlah orang agar menyala (1&#8288;–&#8288;20)</label>
+              <input type="number" id="parameter-min-orang" name="parameter-min-orang" class="input-form angka-tabular"
+                     min="1" max="20" step="1" inputmode="numeric">
+            </div>
+            <div class="kelompok-form">
+              <label for="parameter-menit-kosong" class="label-form">Menit kosong sebelum mati (1&#8288;–&#8288;60)</label>
+              <input type="number" id="parameter-menit-kosong" name="parameter-menit-kosong" class="input-form angka-tabular"
+                     min="1" max="60" step="1" inputmode="numeric">
+            </div>
+            <div class="kelompok-form">
+              <label for="parameter-durasi-tahan" class="label-form">Durasi tahan bawaan</label>
+              <!-- Pilihan, bukan angka bebas: kolomnya CHECK IN (30, 60, 120). -->
+              <select id="parameter-durasi-tahan" name="parameter-durasi-tahan" class="select-form">
+                <option value="30">30 menit</option>
+                <option value="60">1 jam (60 menit)</option>
+                <option value="120">2 jam (120 menit)</option>
+              </select>
+            </div>
+          </div>
+          <p id="galat-parameter" class="kotak-pesan-error" role="alert" hidden><span data-bind="galat_parameter"></span></p>
+          <div class="baris-tombol">
+            <button type="button" class="btn btn-utama" data-action="simpan-parameter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Simpan parameter</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel-kartu" aria-labelledby="judul-tambah-ruangan">
+        <div class="kepala-seksi">
+          <h2 id="judul-tambah-ruangan" class="judul-seksi">Tambah Ruangan Baru</h2>
+          <p class="deskripsi-halaman">Kode ruangan mengikuti pola A-&#8288;2xx, misalnya A-&#8288;207. Ruangan baru langsung muncul di daftar dan dapat dipilih untuk diatur.</p>
+        </div>
+        <form id="formulir-ruangan-baru" class="kotak-formulir" data-role="operator" novalidate aria-label="Tambah ruangan baru">
+          <div class="grid-dua-kolom">
+            <div class="kelompok-form">
+              <label for="ruangan-baru-kode" class="label-form">Kode ruangan (pola A-&#8288;2xx)</label>
+              <input type="text" id="ruangan-baru-kode" name="ruangan-baru-kode" class="input-form"
+                     maxlength="10" placeholder="A-207" autocomplete="off" spellcheck="false">
+            </div>
+            <div class="kelompok-form">
+              <label for="ruangan-baru-jumlah-ac" class="label-form">Jumlah AC (0&#8288;–&#8288;4)</label>
+              <input type="number" id="ruangan-baru-jumlah-ac" name="ruangan-baru-jumlah-ac" class="input-form angka-tabular"
+                     min="0" max="4" step="1" inputmode="numeric">
+            </div>
+          </div>
+          <p id="galat-ruangan-baru" class="kotak-pesan-error" role="alert" hidden><span data-bind="galat_ruangan_baru"></span></p>
+          <div class="baris-tombol">
+            <button type="button" class="btn btn-utama" data-action="tambah-ruangan">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+              <span>Tambah ruangan</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <section id="ringkasan-perubahan" class="panel-kartu" aria-labelledby="judul-perubahan-pengaturan" hidden>
+        <div class="kepala-seksi">
+          <h2 id="judul-perubahan-pengaturan" class="judul-seksi">Perubahan Terakhir</h2>
+          <p class="petunjuk-form" data-bind="catatan_perubahan"></p>
+        </div>
+        <div class="pembungkus-tabel" tabindex="0" role="region" aria-label="Tabel perubahan terakhir">
+          <table class="tabel-data">
+            <caption class="khusus-pembaca-layar">Nilai lama dan nilai baru</caption>
+            <thead>
+              <tr><th scope="col">Kolom</th><th scope="col">Lama</th><th scope="col">Baru</th></tr>
+            </thead>
+            <tbody data-list="perubahan_pengaturan"></tbody>
+          </table>
+        </div>
+        <template id="tpl-baris-perubahan">
+          <tr><td data-bind="baris_label"></td><td data-bind="baris_lama"></td><td data-bind="baris_baru"></td></tr>
+        </template>
+      </section>
+    </main>
+  </div>
+
+  <footer class="kaki-halaman">
+    <p class="pesan-privasi">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+      <span>Sistem hanya menghitung jumlah orang. Tidak ada rekaman atau pengenalan wajah.</span>
+    </p>
+    <span>BAU Universitas Muhammadiyah Surabaya · <span class="angka-tabular" data-bind="tanggal_hari_ini"></span></span>
+  </footer>
+
+  <!-- Wadah pesan sementara untuk toast.js -->
+  <div id="wadah-toast" class="wadah-toast" role="status" aria-live="polite"></div>
+
+  <!-- Dialog konfirmasi tindakan sulit dibatalkan (penghapusan ruangan) -->
+  <dialog id="dialog-konfirmasi-umum" class="dialog-konfirmasi" aria-labelledby="judul-konfirmasi-umum">
+    <div class="panel-dialog">
+      <div class="dialog-kepala">
+        <h2 id="judul-konfirmasi-umum" class="dialog-judul">Konfirmasi tindakan</h2>
+        <button type="button" class="btn btn-sekunder" data-action="tutup-dialog" aria-label="Tutup dialog">Tutup</button>
+      </div>
+      <div class="dialog-isi">
+        <p data-bind="pesan_konfirmasi">&nbsp;</p>
+      </div>
+      <div class="dialog-kaki">
+        <button type="button" class="btn btn-sekunder" data-action="tutup-dialog">Batal</button>
+        <button type="button" class="btn btn-bahaya" data-konfirmasi-utama>Lanjutkan</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="../js/pages/pengaturan.js"></script>
+</body>
+</html>

@@ -1,0 +1,207 @@
+/* ==========================================================================
+   TOKENS.CSS — Variabel desain "Efisiensi Energi Berbasis IoT" BAU UMSurabaya
+
+   Arah tampilan: tenang dan lapang. Permukaan dipisahkan oleh ruang kosong dan
+   bayangan lembut, bukan garis. Hijau hanya dipakai untuk hal yang aktif atau
+   utama; merah dan kuning hanya untuk status.
+   Mode gelap memakai nama variabel yang sama dan dipasang js/tema.js lewat
+   <html data-tema="terang|gelap">. Warna tidak ditulis langsung di berkas lain.
+   Teks isi tetap minimal 16px (K3-UI-01) dan kontras memenuhi WCAG 2.1 AA.
+   ========================================================================== */
+
+/* Disimpan lokal, bukan dari CDN (lihat vendor/CATATAN-VERSI.md). */
+@font-face {
+  font-family: "Figtree";
+  src: url("../vendor/figtree-latin.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Pergantian mode: seluruh layar berganti halus sekaligus (lihat js/tema.js). */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.28s;
+}
+
+:root {
+  color-scheme: light;
+
+  /* --- Hijau utama --- */
+  --warna-utama: #1B5E3F;
+  --warna-utama-hover: #144930;
+  --warna-di-utama: #FFFFFF;
+  --warna-utama-gelap: #123D2A;
+  --warna-utama-lembut: #E4F0E9;
+  --warna-utama-garis: #B9D6C6;
+
+  /* --- Netral (sedikit kehijauan agar menyatu dengan warna utama) --- */
+  --warna-latar: #F4F7F5;
+  --warna-kartu: #FFFFFF;
+  --warna-latar-sub: #F0F4F1;
+  --warna-sorot: #E3EAE5;
+  --alur-tab: #E3EAE5;
+  --tab-aktif: #FFFFFF;
+  --warna-garis: #E5EBE7;
+  --warna-garis-input: #82938A;
+  --warna-teks: #1E2B24;
+  --warna-teks-sekunder: #54645B;
+  --warna-teks-putih: #FFFFFF;
+
+  /* --- Status (selalu disertai teks dan ikon, K3-UI-04) --- */
+  --status-nyala-latar: #DFF3E7;
+  --status-nyala-garis: #2A8A59;
+  --status-nyala-teks: #12502F;
+
+  --status-mati-latar: #EDF1EE;
+  --status-mati-garis: #8C9991;
+  --status-mati-teks: #46554C;
+
+  --status-kuning-latar: #FDF1D3;
+  --status-kuning-garis: #B47800;
+  --status-kuning-teks: #6B4200;
+
+  --status-merah-latar: #FCEBE8;
+  --status-merah-latar-hover: #F8DAD5;
+  --status-merah-tepi: #EDBDB6;
+  --status-merah-garis: #C8483A;
+  --status-merah-teks: #84231A;
+
+  --warna-bahaya: #B03A2E;
+  --warna-bahaya-hover: #8F2C22;
+  --warna-di-bahaya: #FFFFFF;
+  --warna-fokus: #1B5E3F;
+
+  /* --- Perangkat menyala --- */
+  --lampu-garis: #B97E00;
+  --lampu-isi: #FFE39A;
+
+  /* --- Bidang hijau pekat dan layar kamera: gelap di kedua mode --- */
+  --pekat-teks: #D6E6DD;
+  --pekat-teks-redup: #C4DACE;
+  --pekat-ikon: #D8EFDF;
+  --pekat-ikon-teks: #123D2A;
+  --toast-galat: #84231A;
+  --layar-latar: #141B18;
+  --layar-teks: #FFFFFF;
+  --layar-teks-redup: #C3CEC8;
+  --layar-tabir: rgba(8, 14, 11, 0.78);
+  --layar-langsung: #FF6B5E;
+
+  /* --- Grafik (dibaca ui/grafik.js) --- */
+  --grafik-seri: #2A8A59;
+  --grafik-isian-atas: rgba(42, 138, 89, 0.24);
+  --grafik-isian-bawah: rgba(42, 138, 89, 0.02);
+  --grafik-teks: #54645B;
+  --grafik-garis: #E5EBE7;
+  --grafik-tooltip: #123D2A;
+  --grafik-tooltip-teks: #FFFFFF;
+
+  /* --- Tipografi --- */
+  --font-utama: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --teks-isi: 1rem;
+  --teks-subjudul: 1.125rem;
+  --teks-judul-kartu: 1.25rem;
+  --teks-judul: 1.75rem;
+  --teks-angka-sedang: 1.75rem;
+  --teks-angka-besar: 2rem;
+  --baris-rapat: 1.2;
+  --baris-normal: 1.55;
+
+  /* --- Jarak --- */
+  --jarak-4: 4px;
+  --jarak-8: 8px;
+  --jarak-12: 12px;
+  --jarak-16: 16px;
+  --jarak-20: 20px;
+  --jarak-24: 24px;
+  --jarak-32: 32px;
+
+  /* --- Sudut --- */
+  --radius-kecil: 10px;
+  --radius-sedang: 14px;
+  --radius-besar: 20px;
+  --radius-penuh: 999px;
+
+  /* --- Bayangan --- */
+  --bayangan-kartu: 0 1px 2px rgba(24, 48, 36, 0.04), 0 6px 20px rgba(24, 48, 36, 0.05);
+  --bayangan-kartu-sorot: 0 2px 4px rgba(24, 48, 36, 0.05), 0 12px 32px rgba(24, 48, 36, 0.09);
+  --bayangan-dialog: 0 24px 64px rgba(18, 40, 29, 0.24);
+  --bayangan-tab: 0 1px 4px rgba(24, 48, 36, 0.12);
+  --bayangan-geser: rgba(24, 48, 36, 0.16);
+  --tirai: rgba(18, 40, 29, 0.45);
+
+  --gerak: 0.18s ease;
+
+  /* --- Ukuran kerangka --- */
+  --ukuran-sentuh: 44px;
+  --tinggi-header: 68px;
+  --lebar-nav-samping: 248px;
+  --lebar-maks-konten: 1440px;
+}
+
+/* Dipilih sendiri warnanya, bukan hasil membalik mode terang. */
+[data-tema="gelap"] {
+  color-scheme: dark;
+
+  --warna-utama: #74CFA0;
+  --warna-utama-hover: #92DDB6;
+  --warna-di-utama: #08251A;
+  --warna-utama-gelap: #1D4433;
+  --warna-utama-lembut: #1D3A2D;
+  --warna-utama-garis: #2F5F48;
+
+  --warna-latar: #101613;
+  --warna-kartu: #19211D;
+  --warna-latar-sub: #222C27;
+  --warna-sorot: #2C3832;
+  --alur-tab: #1D2622;
+  --tab-aktif: #34433B;
+  --warna-garis: #2B3631;
+  --warna-garis-input: #75877D;
+  --warna-teks: #E7EEEA;
+  --warna-teks-sekunder: #A5B4AB;
+
+  --status-nyala-latar: #1B3B2B;
+  --status-nyala-garis: #74CFA0;
+  --status-nyala-teks: #A2E5C1;
+
+  --status-mati-latar: #262F2B;
+  --status-mati-garis: #83948A;
+  --status-mati-teks: #BDCAC2;
+
+  --status-kuning-latar: #3D3012;
+  --status-kuning-garis: #DDA83B;
+  --status-kuning-teks: #F6D58D;
+
+  --status-merah-latar: #42231F;
+  --status-merah-latar-hover: #532C26;
+  --status-merah-tepi: #70392F;
+  --status-merah-garis: #EC7F72;
+  --status-merah-teks: #FBBDB3;
+
+  --warna-bahaya: #F59486;
+  --warna-bahaya-hover: #FAADA2;
+  --warna-di-bahaya: #380C07;
+  --warna-fokus: #92DDB6;
+
+  --lampu-garis: #F2C14E;
+  --lampu-isi: #7A5A12;
+  --toast-galat: #7E2C22;
+  --layar-latar: #090D0B;
+
+  --grafik-seri: #74CFA0;
+  --grafik-isian-atas: rgba(116, 207, 160, 0.24);
+  --grafik-isian-bawah: rgba(116, 207, 160, 0.01);
+  --grafik-teks: #A5B4AB;
+  --grafik-garis: #2B3631;
+  --grafik-tooltip: #E7EEEA;
+  --grafik-tooltip-teks: #19211D;
+
+  --bayangan-kartu: 0 1px 2px rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.18);
+  --bayangan-kartu-sorot: 0 2px 4px rgba(0, 0, 0, 0.24), 0 12px 32px rgba(0, 0, 0, 0.36);
+  --bayangan-dialog: 0 24px 64px rgba(0, 0, 0, 0.6);
+  --bayangan-tab: 0 1px 4px rgba(0, 0, 0, 0.35);
+  --bayangan-geser: rgba(0, 0, 0, 0.5);
+  --tirai: rgba(3, 7, 5, 0.66);
+}

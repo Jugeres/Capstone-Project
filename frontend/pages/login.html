@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — Efisiensi Energi Berbasis IoT BAU UMSurabaya</title>
+  <script src="../js/tema.js"></script>
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/halaman.css">
+</head>
+<body class="halaman-masuk">
+  <a href="#isi-utama" class="lewati-ke-isi">Lewati ke isi utama</a>
+
+  <main id="isi-utama" class="konten-masuk" tabindex="-1">
+    <section class="sisi-merek" aria-label="Tentang sistem">
+      <div class="merek-masuk">
+        <span class="ikon-merek" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+        </span>
+        <span class="teks-merek">
+          <span class="nama-sistem">Efisiensi Energi Berbasis IoT</span>
+          <span class="unit-sistem">Biro Administrasi Umum (BAU) UMSurabaya</span>
+        </span>
+      </div>
+
+      <div>
+        <p class="slogan-masuk">Listrik menyala saat ruangan dipakai.</p>
+        <p class="keterangan-masuk">Pantau lampu, AC, dan pemakaian listrik ruang kuliah dari satu layar.</p>
+      </div>
+
+      <p class="kaki-masuk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Sistem hanya menghitung jumlah orang. Tidak ada rekaman atau pengenalan wajah.</span>
+      </p>
+    </section>
+
+    <div class="sisi-formulir">
+      <button type="button" class="tombol-tema" data-action="ganti-tema" aria-label="Mode gelap" aria-pressed="false">
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></span>
+        <span class="sisi-tema"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></span>
+      </button>
+      <div class="kartu-masuk">
+      <div>
+        <h1 class="judul-halaman">Masuk ke Sistem</h1>
+        <p class="deskripsi-halaman">Gunakan akun yang diberikan Operator BAU. Pada kunjungan pertama dengan kata sandi sementara, sistem akan meminta Anda menggantinya lebih dulu.</p>
+      </div>
+
+      <div id="kotak-galat" class="kotak-pesan-error" role="alert" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+        <span data-bind="pesan_galat"></span>
+      </div>
+
+      <form id="form-masuk" class="kotak-formulir" novalidate aria-label="Formulir masuk">
+        <div class="kelompok-form">
+          <label for="nama-pengguna" class="label-form">Nama Pengguna</label>
+          <input type="text" id="nama-pengguna" name="nama-pengguna" class="input-form"
+                 autocomplete="username" autocapitalize="none" spellcheck="false" required>
+        </div>
+
+        <div class="kelompok-form">
+          <label for="kata-sandi" class="label-form">Kata Sandi</label>
+          <div class="input-sandi-grup">
+            <input type="password" id="kata-sandi" name="kata-sandi" class="input-form"
+                   autocomplete="current-password" required>
+            <button type="button" class="btn btn-sekunder btn-lihat-sandi" aria-label="Tampilkan atau sembunyikan kata sandi" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-utama btn-penuh" data-action="masuk">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" y1="12" x2="3" y2="12"></line></svg>
+          <span>Masuk</span>
+        </button>
+      </form>
+
+      <table class="tabel-akun-demo">
+        <caption>Akun untuk coba (mode demo)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nama Pengguna</th>
+            <th scope="col">Kata Sandi</th>
+            <th scope="col">Peran</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>operator.demo</td>
+            <td>mock-operator-2026</td>
+            <td>Operator</td>
+          </tr>
+          <tr>
+            <td>pengelola.demo</td>
+            <td>mock-pengelola-2026</td>
+            <td>Pengelola BAU</td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="../js/pages/login.js"></script>
+</body>
+</html>

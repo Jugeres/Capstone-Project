@@ -1,0 +1,21 @@
+# ── Bagian frontend (dirawat Anam) ─────────────────────────────
+# Alat lint dan uji diunduh saat CI, tidak ikut masuk repo.
+node_modules/
+npm-debug.log*
+
+# Berkas konfigurasi editor dan sistem operasi.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hasil sementara pengembangan frontend.
+*.local
+frontend/**/*.map
+
+# Jangan pernah ikut ter-commit (syarat C400 / K3-NF-12).
+# Frontend sendiri tidak memuat rahasia; baris ini pengaman tambahan.
+*.env
+.env.*
+*.pem
+*.key

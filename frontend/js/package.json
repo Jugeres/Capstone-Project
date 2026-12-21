@@ -1,0 +1,8 @@
+{
+  "name": "frontend-efisiensi-energi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "uji": "node --test \"uji/*.test.js\""
+  }
+}

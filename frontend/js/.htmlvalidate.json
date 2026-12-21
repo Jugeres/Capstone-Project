@@ -1,0 +1,12 @@
+{
+  "root": true,
+  "rules": {
+    "close-attr": "error",
+    "close-order": "error",
+    "no-dup-id": "error",
+    "no-dup-attr": "error",
+    "void-content": "error",
+    "element-name": "error",
+    "attribute-misuse": "error"
+  }
+}
