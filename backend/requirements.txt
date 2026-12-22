@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+openpyxl
+reportlab
+httpx
+pytest
+tinytuya
+paho-mqtt

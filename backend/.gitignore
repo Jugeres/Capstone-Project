@@ -1,0 +1,4 @@
+.env
+perangkat.json
+*.db
+__pycache__/
